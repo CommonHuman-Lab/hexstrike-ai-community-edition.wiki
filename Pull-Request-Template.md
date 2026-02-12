@@ -39,5 +39,5 @@ Add any context or screenshots here.
 
 ---
 
-### Maintainer Notes
+## Maintainer Notes
 PRs that introduce large unrelated diffs, formatting noise, or bulk-generated code may be closed and requested to be resubmitted in a smaller and more focused scope.
