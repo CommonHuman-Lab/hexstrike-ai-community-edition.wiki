@@ -117,6 +117,18 @@
     Kubernetes penetration testing.  
     **Body:** `{ "additional_args": "" }`
 
+# Database Operations
+
+- **POST `/api/tools/mysql`**  
+    Query a MySQL/MariaDB database.  
+    **Body:**`{ "host": "127.0.0.1", "user": "root", "password": "", "database": "testdb", "query": "SELECT * FROM users;" }`
+- **POST `/api/tools/postgresql`**  
+    Query a PostgreSQL database.  
+    **Body:** `{ "host": "127.0.0.1", "user": "postgres", "password": "", "database": "testdb", "query": "SELECT * FROM users;" }`
+- **POST `/api/tools/sqlite`**  
+    Query a SQLite database file.  
+    **Body:**  `{ "db_path": "/path/to/test.db", "query": "SELECT * FROM users;" }`
+
 # Example: WHOIS Lookup
 ``` bash
 curl -X POST http://127.0.0.1:8888/api/tools/whois \
