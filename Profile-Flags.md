@@ -1,10 +1,11 @@
 This page provides a quick overview of each tool profile available. 
 Each category groups related tools for specific security, analysis, or automation tasks.
 
-To use one use the `--profile <PROFILE_NAME>` on the MCP.
+- Use `--profile full` for the complete arsenal 
+- Uses default for the recommended set, if none specified.
 
-**Example usage**: 
-`hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile web_fuzz recon net_scan`
+**Example usage**:
+`hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile web_fuzz recon`
 
 # Special Profiles
 
