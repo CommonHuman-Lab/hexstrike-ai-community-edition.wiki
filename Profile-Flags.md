@@ -208,6 +208,8 @@ AI-driven tool selection and task guidance.
 **Vulnerability intelligence gathering.**
 Gather and analyze vulnerability intelligence.
 
+# System Profiles
+
 ## `visual`
 **Visual output and reporting.**
 Generate visual reports and output.
