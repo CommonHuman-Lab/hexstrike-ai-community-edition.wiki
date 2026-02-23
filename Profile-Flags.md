@@ -3,7 +3,7 @@ Each category groups related tools for specific security, analysis, or automatio
 
 To use one use the `--profile <PROFILE_NAME>` on the MCP.
 
-Example usage
+**Example usage**: 
 `hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile web_fuzz recon net_scan`
 
 # Special Profiles
