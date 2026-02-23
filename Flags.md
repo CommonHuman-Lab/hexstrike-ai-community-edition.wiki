@@ -7,7 +7,7 @@ Activate Minimal Mode for the MCP client:
 - Ideal for lightweight deployments, automation pipelines, or resource-constrained systems.
 - Streamlined integration—perfect for embedding HexStrike into other platforms or CI/CD workflows.
 
-### Example usage
+**Example usage**
 `hexstrike-env/bin/python3 hexstrike_mcp.py --compact`
 
 ---
@@ -22,5 +22,5 @@ Customize your toolset by loading only the categories you need:
 
 See [Profile Flags](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/wiki/Profile-Flags) for more options.
 
-### Example usage
+**Example usage**
 `hexstrike-env/bin/python3 hexstrike_mcp.py --profile web_fuzz recon net_scan`
