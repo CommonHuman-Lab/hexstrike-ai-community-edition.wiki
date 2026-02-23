@@ -17,9 +17,8 @@ Customize your toolset by loading only the categories you need:
 
 - Select one or more profiles for targeted workflows (e.g., web, network, CTF).
 - Speeds up scans and reduces resource usage.
-- Available profiles:
-core_network, web_app, monitoring, vuln_intel, [visual](vscode-file://vscode-app/usr/share/code/resources/app/out/vs/code/electron-browser/workbench/workbench.html), ai_agents, wordlist, bot, database, cloud_container, file_payload, python_env, additional_security, binary, ctf
-- Use `--profile full` for the complete arsenal, or `--profile default` for the recommended set.
+- Use `--profile full` for the complete arsenal.
+- Uses default for the recommended set, if none specified.
 
 See [Profile Flags](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/wiki/Profile-Flags) for more options.
 
