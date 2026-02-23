@@ -24,4 +24,4 @@ core_network, web_app, monitoring, vuln_intel, [visual](vscode-file://vscode-app
 See [Profile Flags](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/wiki/Profile-Flags) for more options.
 
 ### Example usage
-`hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile web_fuzz recon net_scan`
+`hexstrike-env/bin/python3 hexstrike_mcp.py --profile web_fuzz recon net_scan`
