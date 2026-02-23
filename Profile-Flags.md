@@ -8,6 +8,7 @@ Each category groups related tools for specific security, analysis, or automatio
 `hexstrike-env/bin/python3 hexstrike_mcp.py --profile web_fuzz recon`
 
 # Special Profiles
+Used to register tools for a specific workflow.
 
 ## `compact`
 **Essential gateway tools only.**
