@@ -22,4 +22,4 @@ core_network, web_app, monitoring, vuln_intel, [visual](vscode-file://vscode-app
 - Use `--profile full` for the complete arsenal, or `--profile default` for the recommended set.
 
 ### Example usage
-`hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile web_app core_network ctf`
+`hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile password_cracking recon net_scan`
