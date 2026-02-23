@@ -8,7 +8,7 @@ Activate Minimal Mode for the MCP client:
 - Streamlined integration—perfect for embedding HexStrike into other platforms or CI/CD workflows.
 
 ### Example usage
-`hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --compact`
+`hexstrike-env/bin/python3 hexstrike_mcp.py --compact`
 
 ---
 
