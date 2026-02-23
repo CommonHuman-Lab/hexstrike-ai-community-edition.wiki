@@ -5,7 +5,7 @@ Each category groups related tools for specific security, analysis, or automatio
 - Uses default for the recommended set, if none specified.
 
 **Example usage**:
-`hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile web_fuzz recon`
+`hexstrike-env/bin/python3 hexstrike_mcp.py --profile web_fuzz recon`
 
 # Special Profiles
 
