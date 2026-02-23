@@ -1,6 +1,6 @@
 # MCP Flags
 
-## `--compact`
+## `compact`
 Activate Minimal Mode for the MCP client:
 
 - Loads only the two essential gateway tools: classify_task and run_tool.
@@ -12,7 +12,7 @@ Activate Minimal Mode for the MCP client:
 
 ---
 
-## `--profile`
+## `profile`
 Customize your toolset by loading only the categories you need:
 
 - Select one or more profiles for targeted workflows (e.g., web, network, CTF).
