@@ -3,7 +3,7 @@ Each category groups related tools for specific security, analysis, or automatio
 
 To use one use the `--profile <PROFILE_NAME>` on the MCP.
 
-# Special Tools
+# Special Profiles
 
 ## `compact`
 **Essential gateway tools only.**
@@ -14,7 +14,7 @@ Compact mode for task classification and execution without registering all tools
 Uses API fuzzing and scanning tools internally to assess endpoints and schemas.
 
 
-# Regular Tools
+# Regular Profiles
 
 ## `stego_analysis`
 **Steganography analysis tools.**
