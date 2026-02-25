@@ -1,8 +1,11 @@
 Adding new tools to HexStrike Community Edition requires a few simple steps.
 We need to implement the MCP tool and the endpoint to go with it. 
 
-MCP tool are located in `mcp_tools/`
-API endpoints are located in `server_api/`
+MCP tool are located in:
+- `mcp_tools/`
+
+API endpoints are located in:
+- `server_api/`
 
 # How to implement HashID
 
