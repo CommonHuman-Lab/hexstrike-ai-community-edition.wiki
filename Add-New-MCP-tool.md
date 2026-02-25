@@ -15,7 +15,6 @@ HashId belongs in the `password_cracking` profile
 Create `hashid.py` in the respected folder
 `mcp_tools/password_cracking/hashid.py`
 
----
 ## Step 2 - Registering and Wiring the Tool Logic
 
 Now that the file is placed correctly in `mcp_tools/password_cracking/hashid.py`, register the tool and connect it to the API.
@@ -147,9 +146,6 @@ This allows:
 - The AI system to interpret the result
 - The calling workflow to continue based on the hash type
 
-
----
-
 ## Step 3 - Add MCP to INIT
 
 Inside `mcp_tools/password_cracking/__init__.py`
@@ -164,7 +160,6 @@ from .aircrack_ng import *
 from .hashid import * #Tool imported
 ```
 
----
 ## Step 4 - Add it to the correct profile
 
 Inside `mcp_core/tool_profiles.py`
@@ -178,8 +173,6 @@ Find the correct profile and add it:
 	lambda mcp, client, logger: register_hashid_tool(mcp, client, logger)
 ],
 ```
-
----
 
 ## Step 5 - Verify the MCP tool is attached. 
 
