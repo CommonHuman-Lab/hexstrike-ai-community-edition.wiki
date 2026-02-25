@@ -58,7 +58,7 @@ def register_hashid_tool(mcp, hexstrike_client, logger):
 	return result
 ```
 
-### 1. Registering the Tool with MCP
+### 1. Registering MCP
 Inside `register_hashid_tool`, we define the function and decorate it with:
 
 ```@mcp.tool()```
