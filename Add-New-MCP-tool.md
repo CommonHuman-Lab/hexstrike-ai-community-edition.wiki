@@ -27,7 +27,7 @@ Now that the file is placed correctly in `mcp_tools/password_cracking/hashid.py`
 > **Important**
 The comment is what the LLMs are reading on how to use the tool, so ensure sufficient comment, look at the other tools for inspiration. 
 
-`hashid.py` 
+hashid.py - source-code
 ``` python
 # mcp_tools/password_cracking/hashid.py
 
