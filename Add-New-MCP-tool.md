@@ -6,7 +6,7 @@ API endpoints are located in `server_api/`
 
 # Example of how to implement HashID. 
 
-## Step 1 - Adding MCP tool
+## Step 1 - Adding the file
 First we have to profile the MCP Tool ([All Profiles](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/tree/master/mcp_tools)).
 > If you are unsure where it belongs, ask on Discord.
 
@@ -15,7 +15,7 @@ HashId belongs in the `password_cracking` profile
 Create `hashid.py` in the respected folder
 `mcp_tools/password_cracking/hashid.py`
 
-## Step 2 - Registering and Wiring the Tool Logic
+## Step 2 - Tool Logic
 
 Now that the file is placed correctly in `mcp_tools/password_cracking/hashid.py`, register the tool and connect it to the API.
 
