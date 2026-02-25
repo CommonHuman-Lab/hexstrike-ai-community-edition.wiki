@@ -8,7 +8,28 @@ Activate Minimal Mode for the MCP client:
 - Streamlined integration—perfect for embedding HexStrike into other platforms or CI/CD workflows.
 
 **Example usage**
-`hexstrike-env/bin/python3 hexstrike_mcp.py --compact`
+```
+hexstrike-env/bin/python3 hexstrike_mcp.py --compact
+```
+
+**Example usage 2**
+```{
+  "servers": {
+    "hexstrike": {
+      "type": "stdio",
+      "command": "/path/to/hexstrike-ai-community-edition/hexstrike-env/bin/python3",
+      "args": [
+        "/path/to/hexstrike-ai-community-edition/hexstrike_mcp.py",
+        "--server",
+        "http://127.0.0.1:8888",
+        "--compact"
+      ]
+    }
+  },
+  "inputs": []
+} 
+```
+
 
 ---
 
@@ -23,4 +44,25 @@ Customize your toolset by loading only the categories you need:
 See [Profile Flags](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/wiki/Profile-Flags) for more options.
 
 **Example usage**
-`hexstrike-env/bin/python3 hexstrike_mcp.py --profile web_fuzz recon net_scan`
+```
+hexstrike-env/bin/python3 hexstrike_mcp.py --profile web_fuzz recon net_scan
+```
+
+**Example usage 2**
+```{
+  "servers": {
+    "hexstrike": {
+      "type": "stdio",
+      "command": "/path/to/hexstrike-ai-community-edition/hexstrike-env/bin/python3",
+      "args": [
+        "/path/to/hexstrike-ai-community-edition/hexstrike_mcp.py",
+        "--server",
+        "http://127.0.0.1:8888",
+        "--profile",
+        "full"
+      ]
+    }
+  },
+  "inputs": []
+} 
+```
