@@ -4,7 +4,7 @@ We need to implement the MCP tool and the endpoint to go with it.
 MCP tool are located in `mcp_tools/`
 API endpoints are located in `server_api/`
 
-# How to implement HashID. 
+# How to implement HashID
 
 > This is just an example, it's already there.
 
