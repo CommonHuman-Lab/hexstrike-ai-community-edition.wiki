@@ -4,7 +4,9 @@ We need to implement the MCP tool and the endpoint to go with it.
 MCP tool are located in `mcp_tools/`
 API endpoints are located in `server_api/`
 
-# Example of how to implement HashID. 
+# How to implement HashID. 
+
+> This is just an example, it's already there.
 
 ## Step 1 - Adding the file
 First we have to profile the MCP Tool ([All Profiles](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/tree/master/mcp_tools)).
