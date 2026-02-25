@@ -69,7 +69,7 @@ This decorator tells the MCP framework:
 Without this decorator, the function would exist, but MCP would not recognize or expose it.
 
 ---
-### 2. Defining the Tool Interface
+### 2. Defining Interface
 
 ```python
 def hashid(  
@@ -88,7 +88,7 @@ This structure ensures the tool can:
 - Return consistent structured output
 
 ---
-### 3. Preparing the Payload
+### 3. Preparing Payload
 
 ```python
 data = {  
@@ -105,7 +105,7 @@ This keeps:
 
 ---
 
-### 4. Logging for Observability
+### 4. Observability
 
 ```python
 logger.info(...)  
@@ -118,7 +118,7 @@ Logging serves two purposes:
 
 ---
 
-### 5. Calling the API
+### 5. Calling API
 
 ```python
 result = hexstrike_client.safe_post(  
@@ -136,7 +136,7 @@ Key points:
 
 ---
 
-### 6. Returning the Result
+### 6. Returning Result
 
 `return result`
 
@@ -160,7 +160,7 @@ from .aircrack_ng import *
 from .hashid import * #Tool imported
 ```
 
-## Step 4 - Add it to profile
+## Step 4 - Add to profile
 
 Inside `mcp_core/tool_profiles.py`
 
