@@ -146,7 +146,7 @@ This allows:
 - The AI system to interpret the result
 - The calling workflow to continue based on the hash type
 
-## Step 3 - Add MCP to INIT
+## Step 3 - Add to INIT
 
 Inside `mcp_tools/password_cracking/__init__.py`
 
@@ -160,7 +160,7 @@ from .aircrack_ng import *
 from .hashid import * #Tool imported
 ```
 
-## Step 4 - Add it to the correct profile
+## Step 4 - Add it to profile
 
 Inside `mcp_core/tool_profiles.py`
 
@@ -174,7 +174,7 @@ Find the correct profile and add it:
 ],
 ```
 
-## Step 5 - Verify the MCP tool is attached. 
+## Step 5 - Verify it 
 
 Fire up the MCP server and check if you can either see the tool in the list, or simply see the log for `Discovered x tools`.
 
