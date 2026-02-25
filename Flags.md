@@ -12,7 +12,7 @@ Activate Minimal Mode for the MCP client:
 hexstrike-env/bin/python3 hexstrike_mcp.py --compact
 ```
 
-**Example usage 2**
+**Example usage**
 ```{
   "servers": {
     "hexstrike": {
