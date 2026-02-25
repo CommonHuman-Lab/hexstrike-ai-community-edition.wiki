@@ -66,3 +66,9 @@ hexstrike-env/bin/python3 hexstrike_mcp.py --profile web_fuzz recon net_scan
   "inputs": []
 } 
 ```
+
+# Server flags
+
+## Debug Mode (`--debug`)
+
+> Enables debugmode for the server.
