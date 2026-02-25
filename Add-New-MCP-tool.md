@@ -4,9 +4,9 @@ We need to implement the MCP tool and the endpoint to go with it.
 MCP tool are located in `mcp_tools/`
 API endpoints are located in `server_api/`
 
-## Example of how to implement HashID. 
+# Example of how to implement HashID. 
 
-### Step 1 - Adding MCP tool
+## Step 1 - Adding MCP tool
 First we have to profile the MCP Tool ([All Profiles](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/tree/master/mcp_tools)).
 > If you are unsure where it belongs, ask on Discord.
 
@@ -16,7 +16,7 @@ Create `hashid.py` in the respected folder
 `mcp_tools/password_cracking/hashid.py`
 
 ---
-### Step 2 - Registering and Wiring the Tool Logic
+## Step 2 - Registering and Wiring the Tool Logic
 
 Now that the file is placed correctly in `mcp_tools/password_cracking/hashid.py`, register the tool and connect it to the API.
 
@@ -59,7 +59,7 @@ def register_hashid_tool(mcp, hexstrike_client, logger):
 	return result
 ```
 
-#### 1. Registering the Tool with MCP
+### 1. Registering the Tool with MCP
 Inside `register_hashid_tool`, we define the function and decorate it with:
 
 ```@mcp.tool()```
@@ -70,7 +70,7 @@ This decorator tells the MCP framework:
 Without this decorator, the function would exist, but MCP would not recognize or expose it.
 
 ---
-#### 2. Defining the Tool Interface
+### 2. Defining the Tool Interface
 
 ```python
 def hashid(  
@@ -89,7 +89,7 @@ This structure ensures the tool can:
 - Return consistent structured output
 
 ---
-#### 3. Preparing the Payload
+### 3. Preparing the Payload
 
 ```python
 data = {  
@@ -106,7 +106,7 @@ This keeps:
 
 ---
 
-#### 4. Logging for Observability
+### 4. Logging for Observability
 
 ```python
 logger.info(...)  
@@ -119,7 +119,7 @@ Logging serves two purposes:
 
 ---
 
-#### 5. Calling the API
+### 5. Calling the API
 
 ```python
 result = hexstrike_client.safe_post(  
@@ -137,7 +137,7 @@ Key points:
 
 ---
 
-#### 6. Returning the Result
+### 6. Returning the Result
 
 `return result`
 
@@ -150,7 +150,7 @@ This allows:
 
 ---
 
-### Step 3 - Add MCP to INIT
+## Step 3 - Add MCP to INIT
 
 Inside `mcp_tools/password_cracking/__init__.py`
 
@@ -165,7 +165,7 @@ from .hashid import * #Tool imported
 ```
 
 ---
-### Step 4 - Add it to the correct profile
+## Step 4 - Add it to the correct profile
 
 Inside `mcp_core/tool_profiles.py`
 
@@ -181,7 +181,7 @@ Find the correct profile and add it:
 
 ---
 
-### Step 5 - Verify the MCP tool is attached. 
+## Step 5 - Verify the MCP tool is attached. 
 
 Fire up the MCP server and check if you can either see the tool in the list, or simply see the log for `Discovered x tools`.
 
