@@ -48,7 +48,7 @@ See [Profile Flags](https://github.com/CommonHuman-Lab/hexstrike-ai-community-ed
 hexstrike-env/bin/python3 hexstrike_mcp.py --profile web_fuzz recon net_scan
 ```
 
-**Example usage 2**
+**Full arsenal**
 ```{
   "servers": {
     "hexstrike": {
