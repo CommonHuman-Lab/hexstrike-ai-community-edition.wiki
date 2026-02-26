@@ -186,4 +186,4 @@ Fire up the MCP server and check if you can either see the tool in the list, or 
 If you aren't using the `--profile full` you might not see it. 
 See [Flags](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/wiki/Flags) for more.
 
-> This was the MCP tool part, you need to create the endpoint as well. 
+> This was the MCP tool part, you need to [create the endpoint](https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition/wiki/Add-New-API-Endpoint) as well.
