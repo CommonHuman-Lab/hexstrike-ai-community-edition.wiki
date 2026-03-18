@@ -1,3 +1,5 @@
+> **Requires:** OpenCode with HexStrike MCP configured.
+
 # HTB CTF Agent (`@htb-ctf`)
 
 A 14-specialist agent system designed to autonomously solve Hack The Box machines and CTF challenges end-to-end. Give it an IP or hostname and a goal, and it will drive the full kill chain from initial port scan through privilege escalation to flag capture.
