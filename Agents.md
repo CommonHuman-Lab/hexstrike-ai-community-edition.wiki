@@ -4,6 +4,14 @@
 
 A 14-specialist agent system designed to autonomously solve Hack The Box machines and CTF challenges end-to-end. Give it an IP or hostname and a goal, and it will drive the full kill chain from initial port scan through privilege escalation to flag capture.
 
+**Key features:**
+- Confirm before fire — the leader builds a structured attack plan and waits for your `yes` before any tool runs.
+- Full kill chain: recon → enumeration → foothold → privilege escalation → flag capture → loot report.
+- 14 specialist subagents: `recon`, `web`, `api`, `service-enum`, and more.
+- Shared state machine via `/tmp/htb-<target>/state.json` — all agents coordinate through a single canonical file.
+- Anti-loop rules prevent duplicate tool runs, blind wordlist exhaustion, and credential spray.
+- Generates a full markdown report at `/tmp/htb-<target>/report.md` on completion.
+
 ## Specialist subagents
 
 Agent | Role
@@ -55,6 +63,16 @@ Preset | Use when
 A 7-specialist agent system designed for autonomous bug bounty hunting. Give it a program name, scope, and goal — it maps the attack surface, discovers endpoints and parameters, tests all viable vulnerability classes, triages findings by severity, and writes a submission-ready report with a working PoC per finding.
 
 Scope enforcement is absolute. Every single tool call is checked against `scope[]` and `out_of_scope[]` before firing. No violations.
+
+**Key features:**
+- Scope-first — scope enforcement is absolute. Every tool call is checked against `scope[]` and `out_of_scope[]` before firing. No violations.
+- Confirm before fire — the leader builds a structured attack plan and waits for your `yes` before any tools run.
+- Full chain: recon → OSINT → enumeration → fuzzing → vulnerability confirmation → report.
+- 7 specialist subagents: `recon`, `osint`, `web`, and more.
+- `web` and `api` agents run in parallel during ENUM and VULN phases for broad scopes.
+- P1–P4 severity triage with CVSSv3 scores on every finding.
+- Auto-generated PoC per finding: working `curl` command + numbered reproduction steps.
+- Final report at `/tmp/bb-<program>/report.md` — submission-ready markdown.
 
 ## Specialist subagents
 
