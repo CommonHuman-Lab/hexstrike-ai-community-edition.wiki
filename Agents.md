@@ -126,3 +126,16 @@ INFO | — | Interesting, below reportable threshold
 `@bugbounty program: HackerOne - Acme, target: https://app.acme.com/, scope: app.acme.com, out_of_scope: [], preset: bb-web, goal: find anything reportable`
 
 The agent will respond with a confirmation table before doing anything. Type `yes` to begin, or describe changes to the plan.
+
+# Recon Agent System (`@recon`)
+
+A 5-specialist agent system built natively for OpenCode, designed for pure read-only information gathering across domains, IP addresses, web applications, and APIs.
+
+**Key features:**
+- Read-only by contract — no exploitation, no payload delivery, no login attempts, no brute-force under any circumstances.
+- Auto-detects target type (domain, IP, web, API) and invokes only the relevant specialists.
+- 5 specialist subagents: `domain`, `network`, `web`, `api`, and `report` — running in parallel where possible.
+- Passive-first: certificate transparency, historical URLs, and OSINT sources always run before active scanning.
+- Nuclei runs in `technologies` and `exposures` mode only — no CVE or exploit templates.
+- Structured report at `/tmp/recon-<target>-<timestamp>/report.md` covering subdomains, open ports, tech stack, API surface, and notable observations.
+
