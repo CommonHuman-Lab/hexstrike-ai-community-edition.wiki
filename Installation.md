@@ -11,6 +11,12 @@ cd hexstrike-ai-community-edition
 ./scripts/install.sh -t -r
 ```
 
+If needed, make scripts executable once:
+
+```bash
+chmod +x scripts/install.sh scripts/run.sh
+```
+
 Optional:
 
 ```bash
@@ -40,3 +46,24 @@ Use `./scripts/install.sh -t -b` to also install heavy optional Python packages.
 Use `./scripts/install.sh -u` to do a `git pull --ff-only` for already-cloned repos (implies `-t`).
 
 Use `./scripts/install.sh -r` to run `./scripts/run.sh --server` automatically after install.
+
+# Manual Setup
+
+```bash
+# 1) Clone
+git clone https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition.git
+cd hexstrike-ai-community-edition
+
+# 2) Create and activate venv
+python3 -m venv hexstrike-env
+source hexstrike-env/bin/activate
+
+# 3) Install dependencies
+pip3 install -r requirements.txt
+
+# 4) Start API server + dashboard (http://localhost:8888)
+python3 hexstrike_server.py
+
+# 5) In a second terminal, start MCP client
+hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile full
+```
