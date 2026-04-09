@@ -44,6 +44,8 @@ Optional:
 
 Use `./scripts/install.sh -t` to install external tools.
 
+Use `./scripts/install.sh -y` to force reinstall of Python requirements.
+
 Use `./scripts/install.sh -t -b` to also install heavy optional Python packages.
 
 Use `./scripts/install.sh -u` to do a `git pull --ff-only` for already-cloned repos (implies `-t`).
