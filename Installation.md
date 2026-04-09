@@ -20,37 +20,19 @@ If needed, make scripts executable once:
 chmod +x scripts/install.sh scripts/run.sh
 ```
 
-Optional:
+## Flags (All Options)
 
-```bash
-# Install only core Python env (no external tools)
-./scripts/install.sh
-
-# Install tools but do not start server
-./scripts/install.sh -t
-
-# Start MCP client only
-./scripts/run.sh --mcp --server-url http://127.0.0.1:8888 --profile full
-
-# Start both (server in background, MCP in foreground)
-./scripts/run.sh --server --mcp --server-url http://127.0.0.1:8888 --profile full
-```
-
-## What the scripts do
-
-- `scripts/install.sh`: Creates `hexstrike-env` and installs Python requirements.
-- `scripts/run.sh`: Starts the API server and/or MCP client (`--server`, `--mcp`).
-
-
-Use `./scripts/install.sh -t` to install external tools.
-
-Use `./scripts/install.sh -y` to force reinstall of Python requirements.
-
-Use `./scripts/install.sh -t -b` to also install heavy optional Python packages.
-
-Use `./scripts/install.sh -u` to do a `git pull --ff-only` for already-cloned repos (implies `-t`).
-
-Use `./scripts/install.sh -r` to run `./scripts/run.sh --server` automatically after install.
+| Short | Long | What it does |
+|---|---|---|
+| `-a` | `--all` | Shortcut for `-s -t -r` |
+| `-t` | `--install-tools` | Install external apt/go/cargo tools and sync `git_tools` repos |
+| `-b` | `--install-big-packages` | Install heavy optional Python deps from `requirements-big.txt` (implies `-t`) |
+| `-u` | `--update-git-tools` | Pull latest changes for already-cloned repos in `git_tools` (implies `-t`) |
+| `-y` | `--update-python-packages` | Force reinstall of Python requirements (ignores dependency stamps) |
+| `-p` | `--python <bin>` | Choose Python binary (default: `python3`) |
+| `-s` | `--update-self` | Run `git pull --ff-only` on this repo (skips when local changes exist) |
+| `-r` | `--run` | Start server after install (`./scripts/run.sh --server`) |
+| `-h` | `--help` | Show install script help |
 
 # Manual Setup
 
