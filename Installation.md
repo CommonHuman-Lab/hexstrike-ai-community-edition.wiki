@@ -7,11 +7,14 @@ Get the server and MCP client running in minutes for AI-powered penetration test
 git clone https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition.git
 cd hexstrike-ai-community-edition
 
-# Recommended default: update + install tools + start server
+# Base install: update repo + install tools + start server
 ./scripts/install.sh -a
 
-# Equivalent long form
-# ./scripts/install.sh -s -t -r
+# With local AI model (~8.4 GB RAM required)
+./scripts/install.sh -a -ai
+
+# With smaller local AI model (~2.5 GB RAM, low-spec machines)
+./scripts/install.sh -a -ai-small
 ```
 
 If needed, make scripts executable once:
@@ -32,6 +35,8 @@ chmod +x scripts/install.sh scripts/run.sh
 | `-p` | `--python <bin>` | Choose Python binary (default: `python3`) |
 | `-s` | `--update-self` | Run `git pull --ff-only` on this repo (skips when local changes exist) |
 | `-r` | `--run` | Start server after install (`./scripts/run.sh --server`) |
+| `-ai` | `-ai` | Install Ollama + pull 9b model + create nyxstrike-qwen (~8.4 GB RAM) |
+| `-ai-small` | `-ai-small` | Install Ollama + pull 4b model + create nyxstrike-qwen (~2.5 GB RAM) |
 | `-h` | `--help` | Show install script help |
 
 # Manual Setup
