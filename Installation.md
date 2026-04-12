@@ -7,37 +7,45 @@ Get the server and MCP client running in minutes for AI-powered penetration test
 git clone https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition.git
 cd hexstrike-ai-community-edition
 
-# Base install: update repo + install tools + start server
-./scripts/install.sh -a
+# Start here
+./nyxstrike.sh -a
 
 # With local AI model (~8.4 GB RAM required)
-./scripts/install.sh -a -ai
+./nyxstrike.sh -a -ai
 
 # With smaller local AI model (~2.5 GB RAM, low-spec machines)
-./scripts/install.sh -a -ai-small
+./nyxstrike.sh -a -ai-small
 ```
 
 If needed, make scripts executable once:
 
 ```bash
-chmod +x scripts/install.sh scripts/run.sh
+chmod +x nyxstrike.sh
 ```
 
 ## Flags (All Options)
 
 | Short | What it does |
 |---|---|
-| `-a` | Shortcut for `-s -t -r` |
+| `-a` | Start here — update repo + install tools + start server |
+| `-s` | Run `git pull --ff-only` on this repo (skips when local changes exist) |
 | `-t` | Install external apt/go/cargo tools and sync `git_tools` repos |
 | `-b` | Install heavy optional Python deps from `requirements-big.txt` (implies `-t`) |
 | `-u` | Pull latest changes for already-cloned repos in `git_tools` (implies `-t`) |
 | `-y` | Force reinstall of Python requirements (ignores dependency stamps) |
 | `-p` | Choose Python binary (default: `python3`) |
-| `-s` | Run `git pull --ff-only` on this repo (skips when local changes exist) |
-| `-r` | Start server after install (`./scripts/run.sh --server`) |
 | `-ai` | Install Ollama + pull 9b model + create nyxstrike-qwen (~8.4 GB RAM) |
 | `-ai-small` | Install Ollama + pull 4b model + create nyxstrike-qwen (~2.5 GB RAM) |
 | `-h` | Show install script help |
+
+## Run
+| Flag | What it does |
+|---|---|
+| `--server` | Start the NyxStrike API server |
+| `--mcp` | Start the MCP client (default when no flags given) |
+| `--server --mcp` | Start server in background + MCP client |
+| `--server-url` | MCP target server URL (default: `http://127.0.0.1:8888`) |
+| `--profile` | MCP profile to use (default: `default`) |
 
 # Manual Setup
 
