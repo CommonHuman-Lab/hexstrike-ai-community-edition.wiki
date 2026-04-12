@@ -25,19 +25,19 @@ chmod +x scripts/install.sh scripts/run.sh
 
 ## Flags (All Options)
 
-| Short | Long | What it does |
-|---|---|---|
-| `-a` | `--all` | Shortcut for `-s -t -r` |
-| `-t` | `--install-tools` | Install external apt/go/cargo tools and sync `git_tools` repos |
-| `-b` | `--install-big-packages` | Install heavy optional Python deps from `requirements-big.txt` (implies `-t`) |
-| `-u` | `--update-git-tools` | Pull latest changes for already-cloned repos in `git_tools` (implies `-t`) |
-| `-y` | `--update-python-packages` | Force reinstall of Python requirements (ignores dependency stamps) |
-| `-p` | `--python <bin>` | Choose Python binary (default: `python3`) |
-| `-s` | `--update-self` | Run `git pull --ff-only` on this repo (skips when local changes exist) |
-| `-r` | `--run` | Start server after install (`./scripts/run.sh --server`) |
-| `-ai` | `-ai` | Install Ollama + pull 9b model + create nyxstrike-qwen (~8.4 GB RAM) |
-| `-ai-small` | `-ai-small` | Install Ollama + pull 4b model + create nyxstrike-qwen (~2.5 GB RAM) |
-| `-h` | `--help` | Show install script help |
+| Short | What it does |
+|---|---|
+| `-a` | Shortcut for `-s -t -r` |
+| `-t` | Install external apt/go/cargo tools and sync `git_tools` repos |
+| `-b` | Install heavy optional Python deps from `requirements-big.txt` (implies `-t`) |
+| `-u` | Pull latest changes for already-cloned repos in `git_tools` (implies `-t`) |
+| `-y` | Force reinstall of Python requirements (ignores dependency stamps) |
+| `-p` | Choose Python binary (default: `python3`) |
+| `-s` | Run `git pull --ff-only` on this repo (skips when local changes exist) |
+| `-r` | Start server after install (`./scripts/run.sh --server`) |
+| `-ai` | Install Ollama + pull 9b model + create nyxstrike-qwen (~8.4 GB RAM) |
+| `-ai-small` | Install Ollama + pull 4b model + create nyxstrike-qwen (~2.5 GB RAM) |
+| `-h` | Show install script help |
 
 # Manual Setup
 
