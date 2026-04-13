@@ -10,11 +10,14 @@ cd hexstrike-ai-community-edition
 # Start here
 ./nyxstrike.sh -a
 
-# With local AI model (~8.4 GB RAM required)
-./nyxstrike.sh -a -ai
+# Start and install external tools
+./nyxstrike.sh -a -t
 
-# With smaller local AI model (~2.5 GB RAM, low-spec machines)
-./nyxstrike.sh -a -ai-small
+# With AI model (~8.4 GB RAM required)
+./nyxstrike.sh -a -t -ai
+
+# With smaller AI model (~2.5 GB RAM, low-spec machines)
+./nyxstrike.sh -a -t -ai-small
 ```
 
 If needed, make scripts executable once:
