@@ -101,3 +101,24 @@ The `--profile` flag controls which tool categories are loaded into the MCP clie
 | `NYXSTRIKE_DATA_DIR` | `.nyxstrike_data/` | Persistent data directory (SQLite DB, run history) |
 | `COMMAND_TIMEOUT` | `500` | Default command timeout in seconds |
 | `DEBUG_MODE` | `0` | Enable Flask debug mode |
+
+## Manual Setup
+
+```bash
+# 1) Clone
+git clone https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition.git
+cd hexstrike-ai-community-edition
+
+# 2) Create and activate venv
+python3 -m venv hexstrike-env
+source hexstrike-env/bin/activate
+
+# 3) Install dependencies
+pip3 install -r requirements.txt
+
+# 4) Start API server + dashboard (http://localhost:8888)
+python3 hexstrike_server.py
+
+# 5) In a second terminal, start MCP client
+hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile full
+```
