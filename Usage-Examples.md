@@ -1,5 +1,3 @@
-# Usage Examples
-
 ## Effective Prompting
 
 For reliable results, always state three things clearly at the start of your session:
