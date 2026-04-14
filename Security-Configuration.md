@@ -1,5 +1,3 @@
-# Security Configuration
-
 ## Default Binding
 
 By default, NyxStrike binds to `127.0.0.1` (localhost only). The API is not accessible from the network unless explicitly configured.
