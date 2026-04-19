@@ -87,6 +87,38 @@ The `--profile` flag controls which tool categories are loaded into the MCP clie
 
 ---
 
+## MCP `compact` mode
+Activate Minimal Mode for the MCP client:
+
+- Loads only the two essential gateway tools: classify_task and run_tool.
+- Ideal for lightweight deployments, automation pipelines, or resource-constrained systems.
+- Streamlined integration—perfect for embedding HexStrike into other platforms or CI/CD workflows.
+
+**Example usage**
+```
+hexstrike-env/bin/python3 hexstrike_mcp.py --compact
+```
+
+**Example usage**
+```{
+  "servers": {
+    "hexstrike": {
+      "type": "stdio",
+      "command": "/path/to/hexstrike-ai-community-edition/hexstrike-env/bin/python3",
+      "args": [
+        "/path/to/hexstrike-ai-community-edition/hexstrike_mcp.py",
+        "--server",
+        "http://127.0.0.1:8888",
+        "--compact"
+      ]
+    }
+  },
+  "inputs": []
+} 
+```
+
+---
+
 ## Environment Variables
 
 | Variable | Default | Purpose |
