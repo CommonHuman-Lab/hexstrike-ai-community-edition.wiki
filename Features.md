@@ -1,3 +1,5 @@
+# What Makes NyxStrike Stand Out
+
 NyxStrike is the only open-source platform that combines an AI-driven attack-chain planner, 185+ real security tools, and a full operator workbench — all accessible from a single MCP connection or web dashboard.
 
 | Feature | Description |
