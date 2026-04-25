@@ -31,7 +31,7 @@ cd nyxstrike
 | `-s` | `--update-self` | Run `git pull` on the NyxStrike repo itself |
 | `-y` | `--update-python-packages` | Force reinstall all Python requirements |
 | `-p <bin>` | `--python <bin>` | Override the Python binary used (e.g. `python3.11`) |
-| `-ai` | | Install Ollama and pull `huihui_ai/qwen3.5-abliterated:9b` (~8.4 GB RAM required) |
+| `-ai` | | Install Ollama and pull `huihui_ai/gemma-4-abliterated:e2b` (~8.4 GB RAM required) |
 | `-ai-small` | | Install Ollama and pull `huihui_ai/qwen3.5-abliterated:4b` (~2.5 GB RAM) |
 | `--server` | | Start the NyxStrike API server only |
 | `--mcp` | | Start the MCP client only |
