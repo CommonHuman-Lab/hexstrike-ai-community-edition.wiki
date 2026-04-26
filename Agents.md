@@ -1,4 +1,4 @@
-> **Requires:** OpenCode with HexStrike MCP configured.
+> **Requires:** OpenCode with NyxStrike MCP configured.
 
 # HTB CTF Agent (`@htb-ctf`)
 
