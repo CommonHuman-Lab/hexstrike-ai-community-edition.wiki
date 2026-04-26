@@ -138,19 +138,19 @@ hexstrike-env/bin/python3 hexstrike_mcp.py --compact
 
 ```bash
 # 1) Clone
-git clone https://github.com/CommonHuman-Lab/hexstrike-ai-community-edition.git
-cd hexstrike-ai-community-edition
+git clone https://github.com/CommonHuman-Lab/nyxstrike.git
+cd nyxstrike
 
 # 2) Create and activate venv
-python3 -m venv hexstrike-env
-source hexstrike-env/bin/activate
+python3 -m venv nyxstrike-env
+source nyxstrike-env/bin/activate
 
 # 3) Install dependencies
 pip3 install -r requirements.txt
 
 # 4) Start API server + dashboard (http://localhost:8888)
-python3 hexstrike_server.py
+python3 nyxstrike_server.py
 
 # 5) In a second terminal, start MCP client
-hexstrike-env/bin/python3 hexstrike_mcp.py --server http://localhost:8888 --profile full
+nyxstrike-env/bin/python3 nyxstrike_mcp.py --server http://localhost:8888 --profile full
 ```
