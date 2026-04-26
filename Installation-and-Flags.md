@@ -92,21 +92,21 @@ Activate Minimal Mode for the MCP client:
 
 - Loads only the two essential gateway tools: classify_task and run_tool.
 - Ideal for lightweight deployments, automation pipelines, or resource-constrained systems.
-- Streamlined integration—perfect for embedding HexStrike into other platforms or CI/CD workflows.
+- Streamlined integration—perfect for embedding NyxStrike into other platforms or CI/CD workflows.
 
 **Example usage**
 ```
-hexstrike-env/bin/python3 hexstrike_mcp.py --compact
+nyxstrike-env/bin/python3 nyxstrike_mcp.py --compact
 ```
 
 **Example usage**
 ```{
   "servers": {
-    "hexstrike": {
+    "nyxstrike": {
       "type": "stdio",
-      "command": "/path/to/hexstrike-ai-community-edition/hexstrike-env/bin/python3",
+      "command": "/path/to/nyxstrike/nyxstrike-env/bin/python3",
       "args": [
-        "/path/to/hexstrike-ai-community-edition/hexstrike_mcp.py",
+        "/path/to/nyxstrike/nyxstrike_mcp.py",
         "--server",
         "http://127.0.0.1:8888",
         "--compact"
