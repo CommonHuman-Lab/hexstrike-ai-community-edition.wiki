@@ -4,7 +4,7 @@ The test suite uses [pytest](https://pytest.org) and the Flask test client — n
 
 ```bash
 # Activate the virtual environment
-source hexstrike-env/bin/activate
+source nyxstrike-env/bin/activate
 
 # Install pytest (one-time)
 pip3 install pytest
