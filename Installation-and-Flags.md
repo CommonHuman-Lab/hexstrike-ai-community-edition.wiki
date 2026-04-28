@@ -27,7 +27,6 @@ cd nyxstrike
 | `-a` | `--all` | Auto-setup: create venv, install Python deps, start server |
 | `-t` | `--install-tools` | Install external security tools (apt, cargo, git clones) |
 | `-b` | `--install-big-packages` | Install heavy Python extras — implies `-t` |
-| `-u` | `--update-git-tools` | Pull already-cloned git tool repos — implies `-t` |
 | `-s` | `--update-self` | Run `git pull` on the NyxStrike repo itself |
 | `-y` | `--update-python-packages` | Force reinstall all Python requirements |
 | `-p <bin>` | `--python <bin>` | Override the Python binary used (e.g. `python3.11`) |
