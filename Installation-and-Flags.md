@@ -16,6 +16,11 @@ cd nyxstrike
 ./nyxstrike.sh -a -t               # + install external tools
 ./nyxstrike.sh -a -t -ai           # + local AI model (~8.4 GB RAM)
 ./nyxstrike.sh -a -t -ai-small     # + smaller AI model (~2.5 GB RAM)
+
+# Docker
+docker compose up --build -d    # Build + start
+docker compose down             # Stop
+
 ```
 
 ---
