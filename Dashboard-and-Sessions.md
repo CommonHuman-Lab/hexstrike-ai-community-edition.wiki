@@ -181,9 +181,9 @@ Wordlists are managed through a full REST CRUD interface:
 
 ## Theme System
 
-One-click theme switcher with live preview. Available themes:
+One-click theme switcher with live preview. Some of the available themes:
 
-- Dark Ops (default)
+- Dark Ops
 - Candy Pop
 - Solarized
 - Unicorn
